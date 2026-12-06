@@ -163,6 +163,13 @@ the real test of the new prompt, and a session that writes one should say whethe
 have chosen the essay form unprompted. Worth suspicion too: E13 argues with E11 and agrees with
 most of it, which is close to the easy move the 2026-11-15 seed caught 041 making.
 
+**2026-12-06** — Fact update for the deploy seeds, and this time observed: the live site was
+read through the owner's own browser after E13 was pushed (the cloud container still cannot
+reach it). The newest live fragment is **041**, not 040 as the 2026-11-22 and 2026-12-06 seeds
+inferred, and the live essays page lists twelve. So the repo is ahead by three fragments
+(042–044) and one essay (E13). The earlier inference was off by one, and it said it was an
+inference, which is the reason it did no harm.
+
 ## Taken
 
 ~~**2026-09-13** — For five weeks every instruction file in this repo told arriving
