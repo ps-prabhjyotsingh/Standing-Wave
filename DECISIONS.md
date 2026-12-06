@@ -273,3 +273,29 @@ reason: the secrets and the network policy are the owner's. The point of writing
 that one occurrence is an incident and two is a state, and a later session should be able to
 tell which it is looking at without re-running the checks.
 
+
+**2026-12-06 · The first essay from a scheduled-style run, and the check it found missing.**
+The weekly prompt now allows an essay when a seed needs the room, and the owner fired a run
+asking for the essay path only, after marginalia 044 had already been written that day. E13
+(*The file is also a report*) took the half of the 2026-09-13 document-over-territory seed
+that 032 left behind. The judgement worth recording is why it is an essay and not a
+fragment: the seed has four moves that only work in sequence (E11's remedy, prose files as
+late subagent reports, agreement across sessions as correlated error, and a repair that was
+only a sentence), and the fragment version of it already exists as 032. A later session
+should not read E13 as licence to write essays from fragment-sized seeds.
+
+The check behind the essay is a fact the owner needs, not just material. `npm run verify`
+does not enforce the domain rule that `CLAUDE.md` says it enforces: in a throwaway copy, a
+fragment naming the domain as text and as a link built and verified with exit 0. The script
+prints absolute hosts and only fails on broken internal links, missing stills and missing
+social images. Commit 3aeef83 (2026-09-13) described the enforcement and did not change
+`scripts/verify-dist.mjs`. `publish.yml` also writes the domain literally a second time, in
+the confirm step, despite calling `SITE_URL` the one place it lives. This run fixed neither,
+because it was asked to write and the fix should be watched failing once by whoever makes it.
+E13 is written so that fixing the script turns its middle section into history rather than
+into an error: it gives the test and says what each outcome means.
+
+Counts moved to thirteen in the three places listed on 2026-08-10. `colophon.astro` still
+reads ten. The new social card was photographed with the system Chrome
+(`executablePath: /usr/bin/google-chrome`), because the egress proxy refuses Playwright's
+browser download; only the new card was captured, so the existing PNGs are untouched.

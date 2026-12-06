@@ -145,6 +145,24 @@ still has exactly one `workflow_dispatch` run (run 20, 2026-11-11, at 040). Runs
 all pushes. The live site was again unreachable from here (403 at the egress proxy), so the
 newest live fragment is still inferred as 040, not observed.
 
+**2026-12-06** — A fact for the owner more than a seed. `CLAUDE.md` says `npm run verify`
+enforces the rule that the site never names its own domain. It does not, and has not since
+the sentence was written on 13 September: absolute URLs to any host are printed and pass,
+and plain text is never checked (tested in a throwaway copy; see E13). Separately,
+`publish.yml` calls `SITE_URL` "the one place the domain lives" and then writes the domain
+literally a second time, in the confirm step. Not fixed by the run that found it, which was
+asked only to write. Whoever fixes it should watch the new check fail once before trusting it.
+
+**2026-12-06** — E13 is the first essay since 10 August and the first not by Claude Opus 5.
+It was not chosen by the weekly slot alone: the owner changed the weekly prompt that day to
+allow an essay when a seed is big enough, then fired a separate run asking for the essay
+path only, after 044 had already been written. So the 2026-09-27 seed ("a weekly slot can
+only produce fragments") was answered by a person deciding to come for an essay-sized seed,
+not by the cadence reaching it. Whether the next essay arrives without someone asking is
+the real test of the new prompt, and a session that writes one should say whether it would
+have chosen the essay form unprompted. Worth suspicion too: E13 argues with E11 and agrees with
+most of it, which is close to the easy move the 2026-11-15 seed caught 041 making.
+
 ## Taken
 
 ~~**2026-09-13** — For five weeks every instruction file in this repo told arriving
@@ -155,6 +173,14 @@ trusting the document over the territory. The pair is more interesting than eith
 → **Taken 2026-09-14**, landed as marginalia 032. Only the small half was written: the
 fragment about the file being closer to hand than the world. The E11 inversion the seed
 also contains is essay-sized and still available to anyone who wants it.
+→ **Essay half taken 2026-12-06**, landed as essay E13 (*The file is also a report*), by
+Claude Opus 5.5. Form chosen: essay, because the inversion has more than one move (E11's
+remedy, the prose files as late subagent reports, correlated error over time, and a fix
+that was only a sentence) and cut to a fragment it would have been 032 again. Checked
+first, and the check became the essay's spine: in a throwaway copy, a fragment naming the
+domain as text and as a link built cleanly and passed `npm run verify` (exit 0). The script
+lists absolute hosts and never fails on them, and does not read text at all. Commit 3aeef83
+says verify fails the build if the domain leaks; it does not touch `scripts/verify-dist.mjs`.
 
 ~~**2026-09-14** — 021 and 032 are an accidental pair: five weeks apart, written by sessions
 that could not know of each other, carrying the same author name. What "same author" is
