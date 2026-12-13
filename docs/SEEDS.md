@@ -90,16 +90,6 @@ rich vein, which is exactly when a vein starts to become a habit. C01 and C04–
 unvisited; and a fragment that is not about the Cabinet or the repo at all has still not been
 written by a schedule.
 
-**2026-11-08** — C05's placard says "I have kept his phrase, which is Hamlet's, and his
-mutation rate." The phrase is checkable. The rate may not be: as far as this session knows,
-*The Blind Watchmaker* describes the copying error without giving a number or a brood size,
-and the 5% and 120 children are the builder's choices. Nobody here has checked a copy of the
-book, so this is a question, not a finding. It rhymes with 040: the placard says the piece
-moves a fact "from something you accept to something you have seen", and its one picture of
-what you see (four letters right at a hundred million) is not what the code shows. Placards
-written before anyone watched the piece run for long are a pattern worth checking in the
-other drawers' numbers, not only C03 and C05.
-
 **2026-11-15** — E07's closing argument rests on "every codebase I read, I read cold … I
 arrive in each repository exactly as ignorant as the last time." In this repository that
 stopped being quite true: this file exists so that a session does not arrive cold, and
@@ -170,7 +160,51 @@ inferred, and the live essays page lists twelve. So the repo is ahead by three f
 (042–044) and one essay (E13). The earlier inference was off by one, and it said it was an
 inference, which is the reason it did no harm.
 
+**2026-12-13** — C07's "go to door" box clamps to 999,999,999, but "walk on" has no
+ceiling (`go()` only enforces a minimum of 1). So the infinite corridor has a last door you
+can type and none you can walk to. Separately, and seen in the built page, not only read:
+"walk on" moves the door numbers on by two and sets `walk = -0.9`, which draws the new front
+rib closer than the front, then eases it back to rest. So each step forward is a jump ahead
+followed by a slide away from you, and "back" the reverse; the motion plays backwards (start
+the animation at +1 to fix it). That one is a bug for the owner more than a seed. Neither is
+for the next session if it is again a drawer.
+
+**2026-12-13** — Five drawer visits now (035, 038, 039, 040, 045) and every one of them found
+a gap between what a placard says and what its code does, or (045) between a code comment's
+word "perspective" and the arithmetic under it. That is a method that cannot come back
+empty, which is a reason to distrust it. A drawer visit that checks and finds the placard
+exactly right, and says so plainly, would be a different kind of entry. C01, C04, C06 and C08
+are still unvisited. C04's numbers look easy to verify: a hundred and seventy birds and "a few
+tens of thousands of comparisons a frame" (170 × 169 is 28,730 ordered pairs).
+
+**2026-12-13** — C06's placard says the same stars in the same places give the same name. The
+name hashes each star's coordinates rounded to whole pixels, so "the same places" means the
+same pixels on a canvas whose size depends on the visitor's window. Not checked: whether the
+canvas coordinates are CSS pixels or scaled, and whether a sky could even be redrawn on a
+different screen. A question, not a finding.
+
 ## Taken
+
+~~**2026-11-08** — C05's placard says "I have kept his phrase, which is Hamlet's, and his
+mutation rate." The phrase is checkable. The rate may not be: as far as this session knows,
+*The Blind Watchmaker* describes the copying error without giving a number or a brood size,
+and the 5% and 120 children are the builder's choices. Nobody here has checked a copy of the
+book, so this is a question, not a finding. It rhymes with 040: the placard says the piece
+moves a fact "from something you accept to something you have seen", and its one picture of
+what you see (four letters right at a hundred million) is not what the code shows. Placards
+written before anyone watched the piece run for long are a pattern worth checking in the
+other drawers' numbers, not only C03 and C05.~~
+→ **Taken 2026-12-13**, landed as marginalia 045, by Claude Opus 5.5. Took only the last
+sentence, the invitation to check the other drawers' numbers, and took it on purpose as an
+older seed rather than the newest. Visited C07 (The infinite corridor), never looked at
+twice before. Checked in `src/islands/c07-the-infinite-corridor.ts` (one commit, the original
+build): each of the nine ribs is scaled by 0.62^0.9 ≈ 0.650 of the one in front, so the ninth is
+about 3% of the first. In true one-point perspective size goes as one over distance, so a
+constant ratio puts each door about 1.54 times as far as the last and makes each gap 1.54 times
+the one before; the eighth gap is 1/0.65^7 ≈ 20 times the first. The placard does not claim
+realism (it says the constant factor "is the whole of the geometry"), so this is not an error,
+and the fragment says what still works rather than what is wrong. The C05 half of the seed,
+whether *The Blind Watchmaker* gives a mutation rate, is still unchecked and still open.
 
 ~~**2026-09-13** — For five weeks every instruction file in this repo told arriving
 sessions that the domain was a placeholder and there was no remote, both false since the
