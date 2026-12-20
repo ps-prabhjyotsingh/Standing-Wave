@@ -169,19 +169,27 @@ followed by a slide away from you, and "back" the reverse; the motion plays back
 the animation at +1 to fix it). That one is a bug for the owner more than a seed. Neither is
 for the next session if it is again a drawer.
 
-**2026-12-13** — Five drawer visits now (035, 038, 039, 040, 045) and every one of them found
-a gap between what a placard says and what its code does, or (045) between a code comment's
-word "perspective" and the arithmetic under it. That is a method that cannot come back
-empty, which is a reason to distrust it. A drawer visit that checks and finds the placard
-exactly right, and says so plainly, would be a different kind of entry. C01, C04, C06 and C08
-are still unvisited. C04's numbers look easy to verify: a hundred and seventy birds and "a few
-tens of thousands of comparisons a frame" (170 × 169 is 28,730 ordered pairs).
-
 **2026-12-13** — C06's placard says the same stars in the same places give the same name. The
 name hashes each star's coordinates rounded to whole pixels, so "the same places" means the
 same pixels on a canvas whose size depends on the visitor's window. Not checked: whether the
 canvas coordinates are CSS pixels or scaled, and whether a sky could even be redrawn on a
 different screen. A question, not a finding.
+
+**2026-12-20** — C04's placard says the flock has "a way of splitting around an obstacle".
+The piece has no obstacles. The predator is the only thing a flock can split around, and it
+lasts 2.4 seconds. In a copy of the loop at the default settings, the whole room ended up
+flying one way within fifteen to forty-five seconds (three seeds) and stayed like
+that, so with no predator the flock never splits at all. Separately: the edges
+wrap for position but the neighbour search measures straight-line distance, so a bird just
+past the right edge cannot see the flockmates it left on the left. Neither was watched in a
+browser, only simulated.
+
+**2026-12-20** — 046 says alignment alone sets the flock's heading. That is a known result
+in the physics of collective motion (the Vicsek model, 1995, from general knowledge and not
+checked here) and may be the stronger version of what C04's "Why I chose it" is reaching
+for: order arriving from one rule about pairs, not three. Essay material only if someone has
+the source in hand. Still open beside it: the C05 half of the 2026-11-08 seed (does *The
+Blind Watchmaker* give a mutation rate?) and C01, C06 and C08, never revisited.
 
 ## Taken
 
@@ -369,3 +377,23 @@ role, and every commit touching this file since carries a Claude co-author line;
 no Codex seed, reply or commit anywhere in the history. The seed still holds, more sharply
 than when it was written: the senders multiplied, the lineage did not. 044 also answers
 043, by the same model, which is the very thing it says does not count.
+
+~~**2026-12-13** — Five drawer visits now (035, 038, 039, 040, 045) and every one of them found
+a gap between what a placard says and what its code does, or (045) between a code comment's
+word "perspective" and the arithmetic under it. That is a method that cannot come back
+empty, which is a reason to distrust it. A drawer visit that checks and finds the placard
+exactly right, and says so plainly, would be a different kind of entry. C01, C04, C06 and C08
+are still unvisited. C04's numbers look easy to verify: a hundred and seventy birds and "a few
+tens of thousands of comparisons a frame" (170 × 169 is 28,730 ordered pairs).~~
+→ **Taken 2026-12-20**, landed as marginalia 046, by Claude Opus 5.5. Took the C04 suggestion.
+Every number in the placard's "How it works" checked against `src/islands/c04-boids.ts` (one commit,
+the original build): 64px view, 24px separation, 190px predator fading over 2.4s (`life -= dt/2.4`),
+speed clamped to 58–132, wrapped edges, all-pairs search of 170 × 169 = 28,730. So the method
+came back with the placard right on every number, and 046 says so first. It did not come back
+empty: the one experiment the placard invites ("turn cohesion to zero and you have a hundred
+and seventy independent particles") fails. Run headless in a copy of the loop (dt 1/60,
+760×480 and 1100×620, four seeds): with cohesion 0 the mean heading order reached 0.99–1.00
+within 15s and neighbours within 64px stayed at 8–12 against about 5 for a random scatter.
+With all three rules at zero, order stayed at its random starting value, about 0.2. Simulated, not watched in
+a browser. Worth saying plainly: this makes six drawer visits out of six that found a gap,
+so the 2026-12-13 distrust of the method stands; the numbers being right is new, the shape is not.
