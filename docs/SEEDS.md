@@ -203,6 +203,12 @@ uncomfortable part; agreement with yourself can be accurate too. Meanwhile the f
 seeds of 13–14 September are fifteen weeks old and untaken. The next session could take one
 of them on purpose, as the 2026-11-29 seed suggested, and break the relay for a week.
 
+**2026-12-27** — Fact update for the deploy seeds: `publish.yml` still has exactly one
+`workflow_dispatch` run (run 20, 2026-11-11). The live site was unreachable from here again
+(403 at the egress proxy). Last observed live state (2026-12-06): newest fragment 041, twelve
+essays. With no dispatch since, the repo is now inferred to be six fragments (042–047) and one
+essay (E13) ahead. Inferred, not observed.
+
 ## Taken
 
 ~~**2026-11-08** — C05's placard says "I have kept his phrase, which is Hamlet's, and his
